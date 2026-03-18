@@ -1,0 +1,109 @@
+.parcoursupplugin-portal {
+    max-width: 860px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+.parcoursupplugin-card {
+    background: #fff;
+    border: 1px solid #d8e2eb;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(30, 55, 90, 0.08);
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+.parcoursupplugin-card-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    align-items: center;
+}
+
+.parcoursupplugin-auth-switch {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.parcoursupplugin-auth-tab {
+    appearance: none;
+    border: 1px solid #c9d7e6;
+    background: #f4f8fb;
+    color: #243746;
+    border-radius: 999px;
+    padding: 10px 14px;
+    cursor: pointer;
+}
+
+.parcoursupplugin-auth-tab.is-active {
+    background: #0f5ca8;
+    color: #fff;
+    border-color: #0f5ca8;
+}
+
+.parcoursupplugin-auth-panel {
+    display: none;
+}
+
+.parcoursupplugin-auth-panel.is-active {
+    display: block;
+}
+
+.parcoursupplugin-form {
+    display: grid;
+    gap: 12px;
+}
+
+.parcoursupplugin-form input,
+.parcoursupplugin-form select,
+.parcoursupplugin-form button {
+    width: 100%;
+}
+
+.parcoursupplugin-form button,
+.parcoursupplugin-secondary {
+    background: #0f5ca8;
+    border: 0;
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.parcoursupplugin-secondary {
+    width: auto;
+    background: #243746;
+}
+
+.parcoursupplugin-notice {
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+.parcoursupplugin-notice-success {
+    background: #e7f7eb;
+    color: #155724;
+}
+
+.parcoursupplugin-notice-error {
+    background: #fdeceb;
+    color: #842029;
+}
+
+.parcoursupplugin-confirm-list {
+    margin: 0;
+    padding-left: 18px;
+}
+
+@media (max-width: 720px) {
+    .parcoursupplugin-card-head {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .parcoursupplugin-auth-switch {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,42 @@
+.parcoursupplugin-grid {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: minmax(320px, 380px) minmax(0, 1fr);
+    margin-top: 20px;
+}
+
+.parcoursupplugin-block {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.parcoursupplugin-admin-form,
+.parcoursupplugin-filter-form {
+    display: grid;
+    gap: 12px;
+}
+
+.parcoursupplugin-admin-form input[type="text"],
+.parcoursupplugin-admin-form input[type="email"],
+.parcoursupplugin-admin-form input[type="password"],
+.parcoursupplugin-admin-form input[type="number"],
+.parcoursupplugin-admin-form input[type="datetime-local"],
+.parcoursupplugin-admin-form select,
+.parcoursupplugin-admin-form textarea,
+.parcoursupplugin-filter-form select {
+    width: 100%;
+}
+
+.parcoursupplugin-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+@media (max-width: 1100px) {
+    .parcoursupplugin-grid {
+        grid-template-columns: 1fr;
+    }
+}
